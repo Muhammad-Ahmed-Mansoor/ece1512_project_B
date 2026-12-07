@@ -1,0 +1,2 @@
+model,run_dir,estimated_bpp,zlib_bpp,arithmetic_left_bpp,arithmetic_up_bpp,ecv2_bpp
+codebook_64,solution_codebook_64_20261207_125112_330920,1.4446329488418996,1.1905059814453125,0.8752975463867188,0.8592071533203125,0.8417434692382812

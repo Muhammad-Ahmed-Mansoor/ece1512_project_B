@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/home/ahmed/work/ece1512_project_B/course_dir/dnn_compression_notebook/runs/solution_larger_20261207_113441_547952/best.pt",
+  "mse": 0.0009175899904221296,
+  "psnr": 31.578138828277588,
+  "ssim": 0.9105805531144142,
+  "estimated_bpp": 1.9401347041130066,
+  "loss": 0.0011116034608334303
+}

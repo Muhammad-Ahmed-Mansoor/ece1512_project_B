@@ -1,0 +1,2 @@
+model,run_dir,estimated_bpp,zlib_bpp,arithmetic_left_bpp,arithmetic_up_bpp,ecv2_bpp
+rate_weight_0.03,solution_rate_weight_0.03_20261207_121938_139215,1.8242638041265309,0.7671279907226562,0.674407958984375,0.6685104370117188,0.6500320434570312

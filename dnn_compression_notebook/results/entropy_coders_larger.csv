@@ -1,0 +1,2 @@
+model,run_dir,estimated_bpp,zlib_bpp,arithmetic_left_bpp,arithmetic_up_bpp,ecv2_bpp
+larger,solution_larger_20261207_113441_547952,1.940188984386623,1.2854232788085938,1.123016357421875,1.1130828857421875,1.0914993286132812
