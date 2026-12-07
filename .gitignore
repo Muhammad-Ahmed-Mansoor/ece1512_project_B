@@ -1,0 +1,6 @@
+data_1um_bicubic/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.zip
+last.pt
