@@ -96,7 +96,7 @@ What the ablations tell us:
 - **Entropy coder.** For the baseline, keeping the best of zlib and context-based arithmetic coding for each image
   brings the rate down to 1.09 bpp, from 1.29 bpp with zlib alone. The model's own estimate (1.94 bpp) is far
   above what the real coder achieves.
-- **Rate weight.** Raising λ trades quality for bits smoothly, from 1.09 bpp at 31.6 dB down to 0.47 bpp at
+- **Rate weight.** Raising λ trades quality for bits smoothly, from 1.09 bpp at 31.6 dB down to 0.46 bpp at
   27.5 dB, and the model uses fewer and fewer codewords (219 of 256 for the baseline, 43 at λ = 0.1). Between
   λ = 0 and the baseline's 1e-4 the differences are within run-to-run noise.
 - **Quantization strategy.** Training fully soft lowers the bitrate but loses 0.6 dB against the baseline, and it
